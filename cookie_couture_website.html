@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#541d2b">
+<title>Cookie Couture | Cookies Made Pretty</title>
+<style>
+:root{--wine:#541d2b;--red:#a52f49;--cherry:#c94b62;--pink:#f2c8cf;--blush:#fae9e8;--cream:#fff8ef;--ink:#38252a;--muted:#806b6d;--line:#ead6d1}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:Georgia,'Times New Roman',serif}a{color:inherit}.topbar{background:var(--wine);color:#fff4ec;text-align:center;padding:10px 16px;font:11px Arial,sans-serif;letter-spacing:2px;text-transform:uppercase}.nav{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:22px max(6vw,20px);border-bottom:1px solid var(--line);background:#fffaf4}.brand{font-size:25px;letter-spacing:2px;color:var(--wine);font-weight:bold}.brand small{display:block;font:9px Arial,sans-serif;letter-spacing:4px;text-align:center;color:var(--red);margin-top:5px}.navlinks{display:flex;gap:24px;flex-wrap:wrap}.navlinks a{text-decoration:none;font:12px Arial,sans-serif;letter-spacing:1px;text-transform:uppercase}.navlinks a:hover{color:var(--red)}.hero{padding:86px 20px 78px;text-align:center;background:radial-gradient(ellipse at 50% 0%,#f7d9d9 0%,#f8e9e2 48%,var(--cream) 100%);position:relative;overflow:hidden}.eyebrow{font:11px Arial,sans-serif;letter-spacing:4px;text-transform:uppercase;color:var(--red)}h1{font-size:clamp(48px,9vw,88px);line-height:.98;margin:20px 0;color:var(--wine);font-weight:normal;letter-spacing:-2px}.hero p{font-size:18px;color:#70565b;max-width:570px;line-height:1.7;margin:0 auto 28px}.btn{display:inline-block;background:var(--wine);color:white;text-decoration:none;border:1px solid var(--wine);padding:15px 25px;font:11px Arial,sans-serif;letter-spacing:2px;text-transform:uppercase;cursor:pointer}.btn:hover{background:var(--red);border-color:var(--red)}.btn.secondary{background:transparent;color:var(--wine);margin-left:8px}.section{padding:76px max(6vw,20px);max-width:1200px;margin:auto}.section-head{text-align:center;margin-bottom:38px}.section-head h2{font-size:42px;font-weight:normal;color:var(--wine);margin:10px 0}.section-head p{color:var(--muted);font:14px Arial,sans-serif;line-height:1.7}.menu-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.menu-item{background:#fffdf9;border:1px solid var(--line);padding:23px;min-height:130px;display:flex;flex-direction:column;justify-content:space-between}.menu-item h3{font-size:22px;font-weight:normal;color:var(--wine);margin:0 0 12px}.price{font:14px Arial,sans-serif;color:var(--red);font-weight:bold}.deal-wrap{background:var(--wine);color:var(--cream);padding:38px;margin-top:28px}.deal-wrap h3{text-align:center;font-size:29px;font-weight:normal;margin:0 0 24px}.deals{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;text-align:center}.deal{border:1px solid #94606a;padding:18px 8px}.deal strong{display:block;font-size:27px;font-weight:normal}.deal span{font:11px Arial,sans-serif;letter-spacing:1px;color:#f0cbd0}.about{background:var(--blush);max-width:none}.about-inner{max-width:900px;margin:auto;text-align:center}.about-inner p{font-size:18px;line-height:1.9;color:#634b50}.order-layout{display:grid;grid-template-columns:1.15fr .85fr;gap:30px;align-items:start}.panel{background:#fffdf9;border:1px solid var(--line);padding:28px}.panel h3{font-size:27px;font-weight:normal;color:var(--wine);margin:0 0 22px}.field{margin-bottom:17px}.field label{display:block;font:11px Arial,sans-serif;letter-spacing:1px;text-transform:uppercase;color:var(--muted);margin-bottom:8px}.field input,.field select,.field textarea{width:100%;padding:13px;border:1px solid var(--line);background:#fffaf6;color:var(--ink);font:14px Arial,sans-serif;border-radius:0}.field textarea{min-height:90px;resize:vertical}.cookie-row{display:grid;grid-template-columns:1fr 90px;gap:12px;align-items:center;padding:11px 0;border-bottom:1px solid #f0e5df}.cookie-row label{font-size:16px}.cookie-row small{display:block;color:var(--muted);font:12px Arial,sans-serif;margin-top:4px}.cookie-row input{width:100%;padding:9px;border:1px solid var(--line);font:14px Arial,sans-serif}.total{display:flex;justify-content:space-between;border-top:1px solid var(--line);padding-top:18px;margin-top:18px;font-size:20px;color:var(--wine)}.hint{font:12px Arial,sans-serif;line-height:1.7;color:var(--muted)}.notice{background:#faeeee;border-left:3px solid var(--cherry);padding:14px;margin:18px 0;font:12px Arial,sans-serif;line-height:1.7}.payment-card{background:var(--blush);padding:23px;margin-top:18px}.cash-tag{font-size:26px;color:var(--wine);margin:9px 0 16px}.copy-btn{border:1px solid var(--wine);background:transparent;padding:10px 13px;color:var(--wine);font:11px Arial,sans-serif;letter-spacing:1px;text-transform:uppercase;cursor:pointer}.steps{padding-left:20px;color:#674f53;font:14px Arial,sans-serif;line-height:2}.footer{background:var(--wine);color:#f9e9e3;text-align:center;padding:42px 20px}.footer .brand{color:#fff1e9}.footer p{font:12px Arial,sans-serif;line-height:1.8;color:#e9cbd0}.fineprint{font:11px Arial,sans-serif;color:#e1b9c0;margin-top:24px}
+@media(max-width:760px){.nav{align-items:flex-start;flex-direction:column}.navlinks{gap:15px}.menu-grid{grid-template-columns:repeat(2,1fr)}.deals{grid-template-columns:repeat(2,1fr)}.order-layout{grid-template-columns:1fr}.hero{padding:65px 20px}.section{padding:58px 20px}}
+@media(max-width:420px){.menu-grid{grid-template-columns:1fr}.btn.secondary{margin:10px 0 0}.panel{padding:20px}}
+</style>
+</head>
+<body>
+<div class="topbar">Freshly baked • Made with love • Cookies made pretty</div>
+<nav class="nav">
+  <div class="brand">COOKIE COUTURE<small>COOKIES MADE PRETTY</small></div>
+  <div class="navlinks"><a href="#menu">Menu</a><a href="#about">Our Story</a><a href="#order">Order</a><a href="#payment">Payment</a></div>
+</nav>
+<header class="hero">
+  <div class="eyebrow">A little sweetness in every bite</div>
+  <h1>Cookies,<br><i>with couture.</i></h1>
+  <p>Homemade cookies and sweet treats, baked with care and made to make your day a little sweeter.</p>
+  <a class="btn" href="#order">Place an order</a>
+  <a class="btn secondary" href="#menu">Explore the menu</a>
+</header>
+<main>
+<section class="section" id="menu">
+  <div class="section-head"><div class="eyebrow">The good stuff</div><h2>Our Cookie Menu</h2><p>Choose your favorites. Menu is currently offered without product photos.</p></div>
+  <div class="menu-grid">
+    <article class="menu-item"><h3>Chocolate Chip</h3><span class="price">$2.50 each</span></article>
+    <article class="menu-item"><h3>Red Velvet</h3><span class="price">$3.00 each</span></article>
+    <article class="menu-item"><h3>Oreo</h3><span class="price">$3.00 each</span></article>
+    <article class="menu-item"><h3>Strawberry Shortcake</h3><span class="price">$3.50 each</span></article>
+    <article class="menu-item"><h3>Cookie Monster</h3><span class="price">$3.00 each</span></article>
+    <article class="menu-item"><h3>Strawberry Lemon</h3><span class="price">$2.00 each</span></article>
+  </div>
+  <div class="deal-wrap"><h3>Make it a box</h3><div class="deals">
+    <div class="deal"><strong>2 for $5.50</strong><span>TWO COOKIES</span></div>
+    <div class="deal"><strong>4 for $11</strong><span>FOUR COOKIES</span></div>
+    <div class="deal"><strong>6 for $16</strong><span>SIX COOKIES</span></div>
+    <div class="deal"><strong>12 for $30</strong><span>DOZEN COOKIES</span></div>
+  </div></div>
+</section>
+<section class="about" id="about"><div class="section about-inner">
+  <div class="eyebrow">Meet the bakers</div><h2 style="font-size:42px;font-weight:normal;color:var(--wine)">A family-sized love for sweets.</h2>
+  <p>Cookie Couture is a cousin-owned baking business built around homemade cookies, fun flavors, and sweet details. We love creating treats, putting together cute packaging, and sharing a little behind-the-scenes look at what we're baking.</p>
+  <p><i>Thanks for supporting our little business. Every order means so much to us.</i></p>
+</div></section>
+<section class="section" id="order">
+  <div class="section-head"><div class="eyebrow">Let's make it sweet</div><h2>Place an Order</h2><p>Fill out the form and create an order request. We'll confirm availability and pickup details with you.</p></div>
+  <div class="order-layout">
+    <div class="panel">
+      <h3>Your order details</h3>
+      <form id="orderForm">
+        <div class="field"><label for="customer">Your name</label><input id="customer" required placeholder="First and last name"></div>
+        <div class="field"><label for="contact">Best way to contact you</label><input id="contact" required placeholder="Phone number or social media username"></div>
+        <div class="field"><label for="date">Preferred pickup date</label><input id="date" type="date"></div>
+        <div class="field"><label>Choose your cookies (quantity)</label></div>
+        <div id="cookieChoices"></div>
+        <div class="field" style="margin-top:18px"><label for="pickup">Pickup / delivery preference</label><select id="pickup"><option value="Local pickup (details to be arranged)">Local pickup (details to be arranged)</option><option value="Ask about other arrangements">Ask about other arrangements</option></select></div>
+        <div class="field"><label for="notes">Special requests or notes</label><textarea id="notes" placeholder="Flavor mix, questions, or other details"></textarea></div>
+        <div class="total"><span>Estimated total</span><strong id="total">$0.00</strong></div>
+        <p class="hint">Box deals are listed above. This form calculates individual cookie prices; if you'd like a box deal, mention it in your notes and we'll confirm the total.</p>
+        <button class="btn" type="submit">Create order request</button>
+      </form>
+      <div id="orderResult" class="notice" hidden aria-live="polite"></div>
+    </div>
+    <aside>
+      <div class="panel"><h3>How ordering works</h3><ol class="steps"><li>Choose your cookies and fill in your details.</li><li>Copy your order request and send it to us through your preferred contact method.</li><li>We'll reply to confirm availability, final price, and pickup arrangements.</li><li>Once confirmed, you can send payment using Cash App.</li></ol><div class="notice">Submitting an order request does not automatically reserve cookies or confirm an order. Please wait for our confirmation before paying.</div></div>
+      <div class="payment-card" id="payment"><div class="eyebrow">Easy payment</div><h3 style="font-size:27px;font-weight:normal;color:var(--wine);margin:8px 0">Pay with Cash App</h3><div class="cash-tag">$imanilove098</div><a class="btn" href="https://cash.app/$imanilove098" target="_blank" rel="noopener">Open Cash App</a><p class="hint">Please pay only after your order has been confirmed. Include your name or order details in the payment note.</p><button class="copy-btn" type="button" id="copyTag">Copy Cash App name</button></div>
+    </aside>
+  </div>
+</section>
+<section class="section" style="padding-top:10px;text-align:center">
+  <div class="eyebrow">A sweet little thank you</div><h2 style="font-size:34px;font-weight:normal;color:var(--wine)">Thank you for supporting Cookie Couture.</h2>
+  <p class="hint">For questions about flavors, availability, or custom treats, contact us using the details you provide when placing an order.</p>
+</section>
+</main>
+<footer class="footer"><div class="brand">COOKIE COUTURE</div><p>COOKIES MADE PRETTY<br>Homemade with love • Cousin-owned</p><div class="fineprint">© <span id="year"></span> Cookie Couture. All rights reserved.</div></footer>
+<script>
+const cookies=[
+ {name:"Chocolate Chip",price:2.50},{name:"Red Velvet",price:3.00},
+ {name:"Oreo",price:3.00},{name:"Strawberry Shortcake",price:3.50},
+ {name:"Cookie Monster",price:3.00},{name:"Strawberry Lemon",price:2.00}
+];
+const choices=document.getElementById("cookieChoices");
+cookies.forEach((c,i)=>{
+ const row=document.createElement("div");row.className="cookie-row";
+ const label=document.createElement("label");label.htmlFor="qty"+i;
+ label.innerHTML=c.name+'<small>$'+c.price.toFixed(2)+' each</small>';
+ const input=document.createElement("input");input.type="number";input.id="qty"+i;input.min="0";input.max="99";input.value="0";input.setAttribute("aria-label",c.name+" quantity");input.addEventListener("input",updateTotal);
+ row.append(label,input);choices.append(row);
+});
+function updateTotal(){let total=0;cookies.forEach((c,i)=>{let q=Math.max(0,Math.min(99,Number(document.getElementById("qty"+i).value)||0));total+=q*c.price;});document.getElementById("total").textContent="$"+total.toFixed(2);return total;}
+document.getElementById("orderForm").addEventListener("submit",e=>{
+ e.preventDefault();const items=[];cookies.forEach((c,i)=>{const q=Number(document.getElementById("qty"+i).value)||0;if(q>0)items.push(`${q} x ${c.name} ($${(q*c.price).toFixed(2)})`);});
+ if(!items.length){alert("Please choose at least one cookie.");return;}
+ const total=updateTotal();
+ const summary=[
+ "COOKIE COUTURE — ORDER REQUEST",
+ "Name: "+document.getElementById("customer").value,
+ "Contact: "+document.getElementById("contact").value,
+ "Preferred pickup date: "+(document.getElementById("date").value||"Not specified"),
+ "Cookies: "+items.join("; "),
+ "Estimated total: $"+total.toFixed(2),
+ "Preference: "+document.getElementById("pickup").value,
+ "Notes: "+(document.getElementById("notes").value||"None"),
+ "",
+ "Please confirm availability, final price, and pickup details. I understand this is a request, not a confirmed order."
+ ].join("\n");
+ const result=document.getElementById("orderResult");result.hidden=false;
+ result.innerHTML="<strong>Your order request is ready!</strong><p>Copy the order details below and send them to Cookie Couture using the contact information shared by the bakery. Your order is not confirmed until the bakery replies.</p><textarea id='summaryText' style='width:100%;min-height:190px;padding:12px;border:1px solid var(--line);font:13px Arial,sans-serif'></textarea><button class='copy-btn' type='button' id='copyOrder'>Copy order request</button>";
+ document.getElementById("summaryText").value=summary;
+ document.getElementById("copyOrder").addEventListener("click",async()=>{try{await navigator.clipboard.writeText(summary);document.getElementById("copyOrder").textContent="Copied!";}catch(err){document.getElementById("summaryText").select();document.execCommand("copy");document.getElementById("copyOrder").textContent="Select and copy if needed";}});
+ result.scrollIntoView({behavior:"smooth",block:"center"});
+});
+document.getElementById("copyTag").addEventListener("click",async()=>{try{await navigator.clipboard.writeText("$imanilove098");document.getElementById("copyTag").textContent="Copied!";}catch(e){document.getElementById("copyTag").textContent="$imanilove098";}});
+document.getElementById("year").textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
